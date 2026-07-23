@@ -28,7 +28,7 @@ function addTodo() {
     taskInput.value = '';
     saveTodos();
     renderTodo();
-}
+};
 
 function renderTodo() {
     taskList.innerHTML = '';
